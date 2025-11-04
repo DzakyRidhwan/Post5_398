@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="screen_bg">#FDF7FF</color>
+    <color name="fab_bg">#E8DEF8</color>
+    <color name="fab_icon">#1D192B</color>
+
+    <color name="avatar_1_Purbaya">#607D8B</color>
+    <color name="avatar_2_Yudhi">#3F51B5</color>
+    <color name="avatar_3_Sadewa">#9C27B0</color>
+    <color name="avatar_4_Teddy">#E91E63</color>
+    <color name="avatar_5_Mahendra">#009688</color>
+    <color name="avatar_6_Nila">#FF5722</color>
+    <color name="avatar_7_Hermione">#4CAF50</color>
+    <color name="avatar_8_Eli">#FFC107</color>
+    <color name="red">#FF031C</color>
+    <color name="blue">#233AC8</color>
+    <color name="grey">#5B6062</color>
+</resources>
